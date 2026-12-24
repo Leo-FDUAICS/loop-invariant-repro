@@ -1,0 +1,645 @@
+{
+  "1": [
+    "oct",
+    "mix"
+  ],
+  "2": [
+    "oct",
+    "mix"
+  ],
+  "3": [],
+  "4": [],
+  "5": [],
+  "6": [],
+  "7": [
+    "oct",
+    "mix"
+  ],
+  "8": [
+    "oct",
+    "mix"
+  ],
+  "9": [
+    "oct",
+    "mix"
+  ],
+  "10": [
+    "oct",
+    "mix"
+  ],
+  "11": [
+    "oct",
+    "mix"
+  ],
+  "12": [
+    "oct",
+    "mix"
+  ],
+  "13": [
+    "oct",
+    "mix"
+  ],
+  "14": [
+    "oct",
+    "mix"
+  ],
+  "15": [],
+  "16": [
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "17": [],
+  "18": [
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "19": [],
+  "20": [
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "21": [],
+  "22": [
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "23": [],
+  "24": [],
+  "25": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "26": [],
+  "27": [],
+  "28": [],
+  "29": [],
+  "30": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "31": [],
+  "32": [],
+  "33": [],
+  "34": [],
+  "35": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "36": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "37": [
+    "true",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "38": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "39": [
+    "true",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "40": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "41": [
+    "first",
+    "any",
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "42": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "43": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "44": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "45": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "46": [
+    "first",
+    "any",
+    "within",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "47": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "48": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "49": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "50": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "51": [
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "52": [
+    "true",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "53": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "54": [
+    "any",
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "55": [
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "56": [
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "57": [
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "58": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "59": [
+    "any",
+    "within",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "60": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "61": [],
+  "62": [],
+  "63": [],
+  "64": [],
+  "65": [],
+  "66": [],
+  "67": [],
+  "68": [],
+  "69": [],
+  "70": [],
+  "71": [
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "72": [],
+  "73": [
+    "true",
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "74": [
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "75": [],
+  "76": [
+    "true",
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "77": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "78": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "79": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "80": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "81": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "82": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "83": [],
+  "84": [],
+  "85": [],
+  "86": [],
+  "87": [
+    "first",
+    "any",
+    "within",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "88": [],
+  "89": [
+    "first",
+    "any",
+    "within",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "90": [],
+  "91": [
+    "first",
+    "any",
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "92": [
+    "first",
+    "any",
+    "within",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "93": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "mix"
+  ],
+  "94": [
+    "oct",
+    "mix"
+  ],
+  "95": [
+    "first",
+    "any",
+    "within",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "96": [
+    "oct",
+    "mix"
+  ],
+  "97": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "98": [
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "99": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "mix"
+  ],
+  "100": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "mix"
+  ],
+  "101": [],
+  "102": [],
+  "103": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "104": [],
+  "105": [],
+  "106": [],
+  "107": [],
+  "108": [
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "109": [],
+  "110": [],
+  "111": [],
+  "112": [],
+  "113": [],
+  "114": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "115": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "116": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "117": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ],
+  "118": [],
+  "119": [],
+  "120": [
+    "oct",
+    "mix"
+  ],
+  "121": [
+    "oct",
+    "mix"
+  ],
+  "122": [],
+  "123": [],
+  "124": [],
+  "125": [],
+  "126": [],
+  "127": [],
+  "128": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "129": [
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "130": [],
+  "131": [],
+  "132": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "interval",
+    "oct",
+    "mix"
+  ],
+  "133": [
+    "first",
+    "any",
+    "within",
+    "separate",
+    "pool",
+    "oct",
+    "mix"
+  ]
+}

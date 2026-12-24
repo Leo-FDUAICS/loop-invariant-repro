@@ -1,0 +1,121 @@
+{
+  "procedures": {
+    "first": {
+      "proved": 37,
+      "deduplicated_nontrivial": 26,
+      "queries": 245
+    },
+    "first_pruned": {
+      "proved": 54,
+      "deduplicated_nontrivial": 34,
+      "queries": 757
+    },
+    "any": {
+      "proved": 39,
+      "deduplicated_nontrivial": 27,
+      "queries": 772
+    },
+    "within": {
+      "proved": 56,
+      "deduplicated_nontrivial": 35,
+      "queries": 2610
+    },
+    "cached": {
+      "proved": 56,
+      "deduplicated_nontrivial": 35,
+      "queries": 1038
+    },
+    "separate": {
+      "proved": 43,
+      "deduplicated_nontrivial": 28,
+      "queries": 1199
+    },
+    "pool": {
+      "proved": 56,
+      "deduplicated_nontrivial": 35,
+      "queries": 784
+    }
+  },
+  "skipped_identical_texts_before_stop": 262,
+  "only_after_pool": [],
+  "failure_groups": {
+    "columns": [
+      "n",
+      "main",
+      "review",
+      "feedback"
+    ],
+    "rows": {
+      "syntax": [
+        3,
+        0,
+        0,
+        0
+      ],
+      "entry": [
+        53,
+        0,
+        2,
+        3
+      ],
+      "step": [
+        12,
+        2,
+        3,
+        3
+      ],
+      "exit": [
+        11,
+        0,
+        4,
+        4
+      ]
+    }
+  },
+  "feedback_only": [
+    3,
+    17,
+    96
+  ],
+  "review_only": [
+    7,
+    86
+  ],
+  "both": [
+    36,
+    51,
+    57,
+    71,
+    74,
+    120,
+    121
+  ],
+  "unique_subset_added": {
+    "main": 1,
+    "review": 7,
+    "feedback": 9
+  },
+  "prefix": {
+    "raw": [
+      37,
+      38,
+      39,
+      39,
+      39
+    ],
+    "within": [
+      54,
+      55,
+      56,
+      56,
+      56
+    ],
+    "pool": [
+      54,
+      55,
+      56,
+      56,
+      56
+    ]
+  }
+}
